@@ -1,0 +1,21 @@
+﻿<svg width="920" height="220" viewBox="0 0 920 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="18" y1="18" x2="202" y2="202" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="184" height="184" rx="44" fill="url(#g)"/>
+  <path d="M62 62H118C142 62 162 82 162 106C162 131 142 150 118 150H88V182H62V62Z" stroke="#E6EEFF" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M89 106H118" stroke="#E6EEFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M258 87H297C313 87 327 93 337 103C347 113 352 126 352 142C352 158 347 172 337 182C327 192 313 197 297 197H258V87ZM283 109V175H297C306 175 314 172 320 166C326 160 329 152 329 142C329 132 326 124 320 118C314 112 306 109 297 109H283Z" fill="#F8FAFF"/>
+  <path d="M383 87H470V109H408V132H463V153H408V197H383V87Z" fill="#F8FAFF"/>
+  <path d="M495 87H521V197H495V87Z" fill="#F8FAFF"/>
+  <path d="M548 87H577L605 132L633 87H662L620 150V197H595V150L548 87Z" fill="#F8FAFF"/>
+  <path d="M680 87H783V109H744V197H719V109H680V87Z" fill="#F8FAFF"/>
+  <path d="M800 87H825V197H800V87Z" fill="#F8FAFF"/>
+  <path d="M848 87H873V197H848V87Z" fill="#F8FAFF"/>
+  <path d="M896 87H921V197H896V87Z" fill="#F8FAFF"/>
+</svg>
+

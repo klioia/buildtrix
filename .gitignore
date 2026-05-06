@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.turbo
+.codex-artifacts
+.env
+.env.local
+.next
+dist
+coverage
+*.tsbuildinfo
+

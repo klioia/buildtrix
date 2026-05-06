@@ -1,0 +1,5 @@
+<svg width="980" height="220" viewBox="0 0 980 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M64 22H130C141.046 22 150 30.9543 150 42V104H176C230.124 104 274 147.876 274 202C274 256.124 230.124 300 176 300H96C47.3989 300 8 260.601 8 212V42C8 30.9543 16.9543 22 28 22H64Z" transform="scale(0.72)" stroke="white" stroke-width="18" stroke-linejoin="round"/>
+  <circle cx="62" cy="150" r="22" stroke="white" stroke-width="14"/>
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Geist, Inter, Helvetica, Arial, sans-serif" font-size="108" font-weight="500" letter-spacing="0"><tspan x="248" y="150.4">Buildtrix</tspan></text>
+</svg>
